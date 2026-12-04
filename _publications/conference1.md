@@ -3,7 +3,7 @@ title: "Minibatch Selection for Language Models via Partition Matroid Constraine
 collection: publications
 category: conference
 permalink: /publication/conference1
-date: 2026-06-05
+date: 2026-01-31
 authors: 'Prayas Agrawal, Prateek Chanda, <b>Ishita Khatri</b>, Ganesh Ramakrishnan, Bamdev Mishra, Pratik Jawanpuria'
 venue: 'ICML'
 pdf: 'https://arxiv.org/pdf/2606.07954'
