@@ -1,13 +1,13 @@
 ---
-title: "An Empirical Comparison of Measures of Memorization in Language Models"
+title: "Minibatch Selection for Language Models via Partition Matroid Constrained Gradient Matching"
 collection: publications
 category: conference
-permalink: /publication/workshop1
+permalink: /publication/conference1
 date: 2026-06-05
-authors: '<b>Ishita Khatri</b>, Krishna Pillutla'
-venue: Workshop on Synthetic Data Generation and Management for Building AI Systems in ACM SIGMOD + PODS 2026 (SynthAI@SIGMOD 2026)'
-presentation: 'Poster presentation'
-pdf: '/files/workshop1_paper.pdf'
-code: 'https://github.com/Ishita-Khatri/Exposure-vs-FIL'
-poster: '/files/workshop1_poster.pdf'
+authors: 'Prayas Agrawal, Prateek Chanda, <b>Ishita Khatri</b>, Ganesh Ramakrishnan, Bamdev Mishra, Pratik Jawanpuria'
+venue: 'ICML'
+pdf: 'https://arxiv.org/pdf/2606.07954'
+code: 'https://github.com/efficiency-learning/PartitionSEL'
+poster: 'https://icml.cc/media/PosterPDFs/ICML%202026/64010.png?t=1782974228.6246912'
+presentation: 'conference1_presentation.pdf'
 ---
