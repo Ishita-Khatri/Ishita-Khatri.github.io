@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/conference2
 date: 2025-07-15
 authors: '<b>Ishita Khatri</b>, Yamini Patankar, Rafael Bischof, Bernd Bickel, Robert J. Flatt'
-venue: International Conference on Structural Analysis of Historical Constructions (SAHC)'
+venue: 'International Conference on Structural Analysis of Historical Constructions (SAHC)'
 # pdf: ''
 code: 'https://github.com/Ishita-Khatri/RAG-For-Heritage-Documentation'
 ---
