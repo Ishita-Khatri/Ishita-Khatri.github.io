@@ -26,8 +26,8 @@ author:
   name             : "Ishita Khatri"
   pronouns         : # example: "she/her"  
   bio              : "Pre-Doctoral Researcher"
-  location         : "IIT Bombay, India"
-  employer         : "CMInDS, IIT Bombay"
+  location         : "CMInDS, IIT Bombay"
+  # employer         : ""
   uri              : # URL
   email            : "ishita30.khatri@gmail.com" 
   googlescholar    : "https://scholar.google.com/citations?user=U_68_nUAAAAJ&hl=en"
