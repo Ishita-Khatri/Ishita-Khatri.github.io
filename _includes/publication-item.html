@@ -1,0 +1,32 @@
+{% include base_path %}
+
+<div class="list__item">
+  <article class="archive__item" style="margin-bottom: 1.5em;">
+
+    <p style="margin: 0 0 0.2em 0;"><strong>{{ post.title }}</strong></p>
+
+    {% if post.authors %}
+      <p style="margin: 0;">{{ post.authors }}</p>
+    {% endif %}
+
+    <p style="margin: 0;">
+      <i>{{ post.venue }}</i>, {{ post.date | date: "%Y" }}
+      {% if post.presentation %} &middot; <strong>{{ post.presentation }}</strong>{% endif %}
+    </p>
+
+    {% if post.pdf or post.code or post.poster %}
+      <p style="margin: 0.3em 0 0 0;">
+        {% if post.pdf %}
+          <a href="{% unless post.pdf contains '://' %}{{ base_path }}{% endunless %}{{ post.pdf }}" target="_blank" rel="noopener">[PDF]</a>
+        {% endif %}
+        {% if post.code %}
+          <a href="{% unless post.code contains '://' %}{{ base_path }}{% endunless %}{{ post.code }}" target="_blank" rel="noopener">[Code]</a>
+        {% endif %}
+        {% if post.poster %}
+          <a href="{% unless post.poster contains '://' %}{{ base_path }}{% endunless %}{{ post.poster }}" target="_blank" rel="noopener">[Poster]</a>
+        {% endif %}
+      </p>
+    {% endif %}
+
+  </article>
+</div>
