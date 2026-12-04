@@ -1,7 +1,7 @@
 ---
 title: "Minibatch Selection for Language Models via Partition Matroid Constrained Gradient Matching"
 collection: publications
-category: conference
+category: conferences
 permalink: /publication/conference1
 date: 2026-01-31
 authors: 'Prayas Agrawal, Prateek Chanda, <b>Ishita Khatri</b>, Ganesh Ramakrishnan, Bamdev Mishra, Pratik Jawanpuria'
