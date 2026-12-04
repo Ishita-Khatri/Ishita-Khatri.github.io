@@ -14,7 +14,7 @@
       {% if post.presentation %} &middot; <strong>{{ post.presentation }}</strong>{% endif %}
     </p>
 
-    {% if post.pdf or post.code or post.poster %}
+    {% if post.pdf or post.code or post.poster or post.slides %}
       <p style="margin: 0.3em 0 0 0;">
         {% if post.pdf %}
           <a href="{% unless post.pdf contains '://' %}{{ base_path }}{% endunless %}{{ post.pdf }}" target="_blank" rel="noopener">[PDF]</a>
@@ -24,6 +24,9 @@
         {% endif %}
         {% if post.poster %}
           <a href="{% unless post.poster contains '://' %}{{ base_path }}{% endunless %}{{ post.poster }}" target="_blank" rel="noopener">[Poster]</a>
+        {% endif %}
+        {% if post.slides %}
+          <a href="{% unless post.slides contains '://' %}{{ base_path }}{% endunless %}{{ post.slides }}" target="_blank" rel="noopener">[Presentation]</a>
         {% endif %}
       </p>
     {% endif %}

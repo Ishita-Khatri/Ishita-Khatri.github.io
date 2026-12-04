@@ -9,5 +9,5 @@ venue: 'ICML'
 pdf: 'https://arxiv.org/pdf/2606.07954'
 code: 'https://github.com/efficiency-learning/PartitionSEL'
 poster: 'https://icml.cc/media/PosterPDFs/ICML%202026/64010.png?t=1782974228.6246912'
-presentation: 'conference1_presentation.pdf'
+slides: 'conference1_presentation.pdf'
 ---
